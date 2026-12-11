@@ -1,0 +1,10 @@
+This package is a static front-end prototype only. It does not connect to a server or database.
+The login/register flow and votes use browser localStorage and are visible only in the same browser profile.
+For a real public awards platform, implement a server API and database with:
+- password_hash/password_verify (or a trusted authentication provider)
+- server-side sessions and CSRF protection
+- database-enforced unique vote rule, e.g. UNIQUE(user_id, category_id)
+- server-side validation and rate limiting
+- admin authorization and audit logs
+- backups, HTTPS, privacy and terms pages
+Never rely on JavaScript or localStorage to secure public voting.
